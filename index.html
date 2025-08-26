@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Datos para el Club de Taekwondo Inemita - TaekwondoData</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://fonts.googleapis.com/css?family=Amatic+SC' rel='stylesheet'>
+    <style>
+        body { font-family: 'Amatic SC', cursive; }
+        .hero-gradient { background: linear-gradient(135deg, #1f2937 0%, #5b21b6 100%); }
+        .card-hover:hover { transform: translateY(-2px); transition: all 0.3s ease; }
+        .section-divider { border-top: 3px solid #4b5563; margin: 3rem 0; }
+        .feature-icon { background: linear-gradient(135deg, #4c1d95 0%, #a855f7 100%); }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-300">
+
+    <!-- Navigation -->
+    <nav class="bg-gray-800 shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-fist-raised text-white"></i>
+                    </div>
+                    <h1 class="text-xl font-bold text-white">TaekwondoData</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="text-gray-300 hover:text-purple-400 transition">Inicio</a>
+                    <a href="#problema" class="text-gray-300 hover:text-purple-400 transition">Problema</a>
+                    <a href="#solucion" class="text-gray-300 hover:text-purple-400 transition">Solución</a>
+                    <a href="#equipo" class="text-gray-300 hover:text-purple-400 transition">Equipo</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient text-white py-16">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                Sistema de Gestión de Datos para el Club de Taekwondo Inemita
+            </h1>
+            <p class="text-xl mb-8 opacity-90">
+                Modernizando la gestión deportiva a través de la tecnología
+            </p>
+            <div class="bg-gray-800 bg-opacity-50 backdrop-blur-lg rounded-xl p-6 max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="text-left">
+                        <h3 class="text-2xl font-semibold mb-4">Proyecto de Grado 2025</h3>
+                        <p class="mb-4"><strong>Institución:</strong> INEM José Félix de Restrepo</p>
+                        <p class="mb-4"><strong>Programa:</strong> Técnico en Programación de Software</p>
+                        <p class="mb-4"><strong>Ficha:</strong> 2919638</p>
+                        <p><strong>Instructor:</strong> Vladimir Montaño</p>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-lg">
+                        <img src="imagenes/imagen1.png" 
+                             alt="Club de Taekwondo en práctica" 
+                             class="w-full h-64 object-cover object-top">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Índice de Contenidos -->
+    <section class="py-12 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-list-ul mr-3 text-purple-400"></i>Índice de Contenidos
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl card-hover cursor-pointer" onclick="document.getElementById('identidad').scrollIntoView()">
+                    <i class="fas fa-building text-2xl text-purple-400 mb-3"></i>
+                    <h3 class="font-semibold text-lg mb-2 text-white">1. Identidad Corporativa</h3>
+                    <p class="text-gray-400 text-sm">TaekwondoData: Misión, Visión y Valores</p>
+                </div>
+                <div class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl card-hover cursor-pointer" onclick="document.getElementById('problema').scrollIntoView()">
+                    <i class="fas fa-exclamation-triangle text-2xl text-purple-400 mb-3"></i>
+                    <h3 class="font-semibold text-lg mb-2 text-white">2. Planteamiento del Problema</h3>
+                    <p class="text-gray-400 text-sm">Análisis de la situación actual del club</p>
+                </div>
+                <div class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl card-hover cursor-pointer" onclick="document.getElementById('justificacion').scrollIntoView()">
+                    <i class="fas fa-lightbulb text-2xl text-purple-400 mb-3"></i>
+                    <h3 class="font-semibold text-lg mb-2 text-white">3. Justificación</h3>
+                    <p class="text-gray-400 text-sm">Necesidades y objetivos del proyecto</p>
+                </div>
+                <div class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl card-hover cursor-pointer" onclick="document.getElementById('solucion').scrollIntoView()">
+                    <i class="fas fa-cogs text-2xl text-purple-400 mb-3"></i>
+                    <h3 class="font-semibold text-lg mb-2 text-white">4. Solución Técnica</h3>
+                    <p class="text-gray-400 text-sm">Descripción de la plataforma digital</p>
+                </div>
+                <div class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl card-hover cursor-pointer" onclick="document.getElementById('financiero').scrollIntoView()">
+                    <i class="fas fa-chart-line text-2xl text-purple-400 mb-3"></i>
+                    <h3 class="font-semibold text-lg mb-2 text-white">5. Análisis Financiero</h3>
+                    <p class="text-gray-400 text-sm">Presupuesto e inversión requerida</p>
+                </div>
+                <div class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl card-hover cursor-pointer" onclick="document.getElementById('equipo').scrollIntoView()">
+                    <i class="fas fa-users text-2xl text-purple-400 mb-3"></i>
+                    <h3 class="font-semibold text-lg mb-2 text-white">6. Equipo de Trabajo</h3>
+                    <p class="text-gray-400 text-sm">Desarrolladores y roles del proyecto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Identidad Corporativa -->
+    <section id="identidad" class="py-16 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-building mr-3 text-purple-400"></i>Identidad Corporativa
+            </h2>
+            
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center justify-center w-24 h-24 bg-purple-600 rounded-full mb-6">
+                    <i class="fas fa-fist-raised text-3xl text-white"></i>
+                </div>
+                <h1 class="text-5xl font-bold text-purple-400 mb-2">TaekwondoData</h1>
+                <p class="text-xl text-gray-400">Plataforma Digital para Gestión Deportiva</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-bullseye mr-2"></i>Misión
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Preservar y promover el legado del Taekwondo Inemita, ofreciendo un espacio para el desarrollo físico, mental y espiritual de nuestros miembros, a través de la formación integral y la gestión eficiente de nuestros recursos mediante tecnología innovadora.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-eye mr-2"></i>Visión
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Ser un club de Taekwondo líder a nivel regional, reconocido por su excelencia en la formación de atletas, la preservación de su historia y la gestión innovadora de sus procesos tecnológicos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-bold mb-6 text-center text-purple-400">
+                    <i class="fas fa-heart mr-2"></i>Nuestros Valores
+                </h3>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-handshake text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg text-white">Respeto</h4>
+                        <p class="text-gray-400 text-sm">Hacia compañeros, instructores y la disciplina</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-dumbbell text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg text-white">Disciplina</h4>
+                        <p class="text-gray-400 text-sm">Constancia en el entrenamiento y crecimiento</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-mountain text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg text-white">Perseverancia</h4>
+                        <p class="text-gray-400 text-sm">Superación de obstáculos y desafíos</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-shield-alt text-white text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg text-white">Lealtad</h4>
+                        <p class="text-gray-400 text-sm">Compromiso con el club y sus miembros</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planteamiento del Problema -->
+    <section id="problema" class="py-16 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-exclamation-triangle mr-3 text-purple-400"></i>Planteamiento del Problema
+            </h2>
+
+            <div class="bg-gray-800 border-l-4 border-purple-500 p-6 mb-8 rounded-r-lg">
+                <h3 class="text-xl font-semibold mb-3 text-purple-300">Pregunta Problematizadora</h3>
+                <p class="text-purple-400 text-lg italic">
+                    ¿Cómo puede una plataforma digital mejorar la gestión de datos y optimizar los procesos administrativos del Club de Taekwondo Inemita, preservando su historia y facilitando su crecimiento futuro?
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-1 gap-8 mb-8">
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-white">Contexto Histórico</h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        El Club de Taekwondo Inemita, fundado en 1976, ha sido un pilar fundamental en la formación de deportistas y en la promoción de los valores del Taekwondo en la comunidad. Sin embargo, la gestión de la información del club se ha mantenido, en gran medida, basada en registros en papel y sistemas desactualizados.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-gray-800 border border-purple-500 p-6 rounded-xl shadow-sm">
+                    <div class="text-purple-400 text-3xl mb-4">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold mb-3 text-white">Información Histórica Inaccesible</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Los registros en papel son vulnerables al deterioro, pérdida y extravío, dificultando la reconstrucción de la trayectoria de los miembros y los logros del club a lo largo del tiempo.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 border border-purple-500 p-6 rounded-xl shadow-sm">
+                    <div class="text-purple-400 text-3xl mb-4">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold mb-3 text-white">Procesos Ineficientes</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        La gestión manual de inscripciones, clasificaciones y eventos consume tiempo excesivo, es susceptible a errores humanos y genera demoras en la atención a los miembros.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 border border-purple-500 p-6 rounded-xl shadow-sm">
+                    <div class="text-purple-400 text-3xl mb-4">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold mb-3 text-white">Falta de Reportes</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        La ausencia de herramientas para generar reportes y estadísticas impide la evaluación del desempeño, identificación de mejoras y planificación estratégica.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-gray-800 p-6 rounded-xl border-l-4 border-purple-500">
+                <h4 class="text-lg font-semibold mb-3 text-purple-300">Impacto de la Problemática</h4>
+                <p class="text-purple-400 leading-relaxed">
+                    Esta situación no solo afecta la productividad del personal del club, sino que también puede generar insatisfacción entre los miembros, disminuir la eficiencia general de la organización y limitar el potencial de crecimiento del club.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Justificación -->
+    <section id="justificacion" class="py-16 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-lightbulb mr-3 text-purple-400"></i>Justificación del Proyecto
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-purple-400">
+                        <i class="fas fa-bullseye mr-2"></i>Objetivo General
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Desarrollar e implementar una plataforma digital integral para el Club de Taekwondo Inemita que optimice la gestión de datos, mejore la eficiencia de los procesos administrativos y facilite la preservación de su historia.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-purple-400">
+                        <i class="fas fa-list-ol mr-2"></i>Objetivos Específicos
+                    </h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-400 mr-2 mt-1"></i>
+                            <span>Diseñar y desarrollar una base de datos segura y organizada</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-400 mr-2 mt-1"></i>
+                            <span>Crear una interfaz intuitiva para gestión de miembros y eventos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-400 mr-2 mt-1"></i>
+                            <span>Implementar funcionalidades de reportes y estadísticas</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 p-8 rounded-xl shadow-lg mb-8">
+                <h3 class="text-2xl font-bold mb-6 text-center text-purple-400">
+                    <i class="fas fa-clipboard-check mr-2"></i>Necesidades a Satisfacer
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex items-start space-x-3">
+                        <div class="feature-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-digitize text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white">Digitalización</h4>
+                            <p class="text-gray-400 text-sm">Registros de miembros y eventos</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-3">
+                        <div class="feature-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-search text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white">Acceso Eficiente</h4>
+                            <p class="text-gray-400 text-sm">Información histórica del club</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-3">
+                        <div class="feature-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-robot text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white">Automatización</h4>
+                            <p class="text-gray-400 text-sm">Procesos de inscripción y clasificación</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-3">
+                        <div class="feature-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-chart-pie text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white">Reportes</h4>
+                            <p class="text-gray-400 text-sm">Estadísticas para toma de decisiones</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-3">
+                        <div class="feature-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-comments text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white">Comunicación</h4>
+                            <p class="text-gray-400 text-sm">Mejorada entre miembros del club</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-3">
+                        <div class="feature-icon w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-shield-alt text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white">Seguridad</h4>
+                            <p class="text-gray-400 text-sm">Protección de datos y respaldos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solución Técnica -->
+    <section id="solucion" class="py-16 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-cogs mr-3 text-purple-400"></i>Solución Técnica - Plataforma TaekwondoData
+            </h2>
+
+            <div class="mb-12">
+                <img src="https://cdn1.genspark.ai/user-upload-image/22_generated/6449c15f-d98e-46d4-b422-d129cd474662" 
+                     alt="Dashboard de la plataforma TaekwondoData" 
+                     class="w-full h-80 object-cover rounded-xl shadow-lg mb-6">
+                <p class="text-center text-gray-400 italic">[Imagen: Plataforma web moderna para gestión de club de taekwondo con dashboard interactivo]</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-desktop mr-2"></i>Descripción de la Plataforma
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        TaekwondoData es una plataforma web desarrollada en PHP y MySQL que permite la gestión integral del Club de Taekwondo Inemita. La plataforma está optimizada para ser accesible desde computadores y dispositivos móviles.
+                    </p>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-gray-300">
+                            <i class="fas fa-check text-purple-400 mr-2"></i>
+                            <span>Compatible con Chrome y navegadores modernos</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <i class="fas fa-check text-purple-400 mr-2"></i>
+                            <span>Diseño responsive para móviles</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <i class="fas fa-check text-purple-400 mr-2"></i>
+                            <span>Conexión segura a internet requerida</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-users mr-2"></i>Público Objetivo
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-chalkboard-teacher text-purple-400 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-white">Entrenadores</h4>
+                                <p class="text-gray-400 text-sm">Gestión completa de miembros y eventos</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-family text-purple-400 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-white">Padres de Familia</h4>
+                                <p class="text-gray-400 text-sm">Seguimiento del progreso de sus hijos</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-fist-raised text-purple-400 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-white">Deportistas</h4>
+                                <p class="text-gray-400 text-sm">Inscripción a eventos y consulta de información</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-800 p-8 rounded-xl">
+                <h3 class="text-2xl font-bold mb-6 text-center text-purple-400">
+                    <i class="fas fa-list-check mr-2"></i>Funcionalidades Principales
+                </h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gray-900 p-6 rounded-lg shadow">
+                        <i class="fas fa-user-plus text-3xl text-purple-400 mb-3"></i>
+                        <h4 class="font-semibold text-lg mb-2 text-white">Registro de Usuarios</h4>
+                        <ul class="text-sm text-gray-400 space-y-1">
+                            <li>• Crear nueva cuenta</li>
+                            <li>• Control de roles</li>
+                            <li>• Validación de datos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-900 p-6 rounded-lg shadow">
+                        <i class="fas fa-calendar-plus text-3xl text-purple-400 mb-3"></i>
+                        <h4 class="font-semibold text-lg mb-2 text-white">Gestión de Eventos</h4>
+                        <ul class="text-sm text-gray-400 space-y-1">
+                            <li>• Configurar eventos</li>
+                            <li>• Activar/Desactivar</li>
+                            <li>• Establecer cupos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-900 p-6 rounded-lg shadow">
+                        <i class="fas fa-clipboard-list text-3xl text-purple-400 mb-3"></i>
+                        <h4 class="font-semibold text-lg mb-2 text-white">Inscripciones</h4>
+                        <ul class="text-sm text-gray-400 space-y-1">
+                            <li>• Listado de eventos</li>
+                            <li>• Formulario de inscripción</li>
+                            <li>• Estado de inscripción</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-900 p-6 rounded-lg shadow">
+                        <i class="fas fa-credit-card text-3xl text-purple-400 mb-3"></i>
+                        <h4 class="font-semibold text-lg mb-2 text-white">Pagos Voluntarios</h4>
+                        <ul class="text-sm text-gray-400 space-y-1">
+                            <li>• Registrar pagos</li>
+                            <li>• Asociar al usuario</li>
+                            <li>• Historial de pagos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-gray-800 p-6 rounded-xl border-l-4 border-purple-500">
+                <h4 class="text-lg font-semibold mb-3 text-purple-300">
+                    <i class="fas fa-shield-alt mr-2"></i>Seguridad y Validación
+                </h4>
+                <p class="text-purple-400 leading-relaxed">
+                    La plataforma requiere contraseñas seguras con más de 12 caracteres, incluyendo mayúsculas y números. Todos los datos se validan antes del almacenamiento y se cuenta con sistema de recuperación de contraseñas por correo electrónico.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Análisis Financiero -->
+    <section id="financiero" class="py-16 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-chart-line mr-3 text-purple-400"></i>Análisis Financiero del Proyecto
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div class="bg-gray-900 p-6 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-green-400 mb-2">$13,950,000</div>
+                    <div class="text-gray-400">Inversión Total</div>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-purple-400 mb-2">6</div>
+                    <div class="text-gray-400">Meses de Desarrollo</div>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-purple-400 mb-2">5</div>
+                    <div class="text-gray-400">Desarrolladores</div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-laptop mr-2"></i>Insumos Tecnológicos
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                            <span class="text-gray-300">Computador Portátil</span>
+                            <span class="font-semibold">$1,500,000</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                            <span class="text-gray-300">Internet WiFi (6 meses)</span>
+                            <span class="font-semibold">$600,000</span>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 font-bold text-purple-400">
+                            <span>Subtotal Insumos:</span>
+                            <span>$2,100,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-chair mr-2"></i>Muebles y Equipos
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                            <span class="text-gray-300">Mesa para Computador</span>
+                            <span class="font-semibold">$100,000</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                            <span class="text-gray-300">Silla Tipo Rimax</span>
+                            <span class="font-semibold">$50,000</span>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 font-bold text-purple-400">
+                            <span>Subtotal Muebles:</span>
+                            <span>$150,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-purple-400">
+                        <i class="fas fa-users mr-2"></i>Talento Humano
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                            <span class="text-gray-300">5 Desarrolladores</span>
+                            <span class="font-semibold">$650,000 c/u</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-gray-700">
+                            <span class="text-gray-300">6 Meses</span>
+                            <span class="font-semibold">$3,900,000 c/u</span>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 font-bold text-purple-400">
+                            <span>Subtotal Honorarios:</span>
+                            <span>$11,700,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-gradient-to-r from-gray-800 to-purple-900 text-white p-8 rounded-xl">
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold mb-2">Inversión Total del Proyecto</h3>
+                    <div class="text-5xl font-bold mb-4">$13,950,000 COP</div>
+                    <p class="text-lg opacity-90">
+                        Desarrollo de plataforma digital integral para 6 meses con equipo de 5 desarrolladores
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipo de Trabajo -->
+    <section id="equipo" class="py-16 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4 text-white">
+                <i class="fas fa-users mr-3 text-purple-400"></i>Equipo de Desarrollo
+            </h2>
+            <p class="text-center text-gray-400 mb-12">Estudiantes del Técnico en Programación de Software - INEM José Félix de Restrepo</p>
+
+            <div class="mb-12">
+                <img src="https://cdn1.genspark.ai/user-upload-image/22_generated/ec1f285d-7878-4754-88e8-d93d5bb36b3f" 
+                     alt="Equipo de estudiantes desarrollando software" 
+                     class="w-full h-80 object-cover rounded-xl shadow-lg mb-6">
+                <p class="text-center text-gray-400 italic">[Imagen: Equipo colaborativo de estudiantes trabajando en desarrollo de software]</p>
+            </div>
+
+            <div class="grid md:grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gray-800 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-crown text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Miguel Ángel Higuita Serrano</h3>
+                            <p class="text-purple-400 font-semibold">Líder de Proyecto y Desarrollador Backend</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>Miguel.higuitaserrano@inemjose.edu.co</p>
+                        <p><i class="fas fa-phone mr-2"></i>301 4583738</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-code text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Juan Pablo Rodríguez Arias</h3>
+                            <p class="text-purple-400 font-semibold">Desarrollador Backend</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>Juan.rodriguezarias@inemjose.edu.co</p>
+                        <p><i class="fas fa-phone mr-2"></i>304 3510204</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-palette text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Luis Fernando Ramírez Rico</h3>
+                            <p class="text-purple-400 font-semibold">Diseñador de Interfaz (UI/UX)</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>Luis.ramirezrico@inemjose.edu.co</p>
+                        <p><i class="fas fa-phone mr-2"></i>324 6847546</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-chart-bar text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Juan Pablo Marín Vigoya</h3>
+                            <p class="text-purple-400 font-semibold">Analista de Datos y Tester</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>Juan.marinvigoya@inemjose.edu.co</p>
+                        <p><i class="fas fa-phone mr-2"></i>310 3971489</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-bug text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Kevin Andrés Herrera Velasco</h3>
+                            <p class="text-purple-400 font-semibold">Tester y Documentador</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>Kevin.herreravelasco@inemjose.edu.co</p>
+                        <p><i class="fas fa-phone mr-2"></i>322 51657 03</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-chalkboard-teacher text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Vladimir Montaño</h3>
+                            <p class="text-purple-400 font-semibold">Instructor SENA - Responsable del Proyecto</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>vmontano@sena.edu.co</p>
+                        <p><i class="fas fa-phone mr-2"></i>300-777-3951</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-800 p-8 rounded-xl">
+                <h3 class="text-2xl font-bold mb-6 text-center text-purple-400">
+                    <i class="fas fa-info-circle mr-2"></i>Información Institucional
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-school text-purple-400 mr-3"></i>
+                            <span><strong>Institución:</strong> INEM José Félix de Restrepo</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-graduation-cap text-purple-400 mr-3"></i>
+                            <span><strong>Programa:</strong> Técnico en Programación de Software</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-id-card text-purple-400 mr-3"></i>
+                            <span><strong>Ficha de Caracterización:</strong> 2919638</span>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-purple-400 mr-3"></i>
+                            <span><strong>Regional:</strong> Antioquia</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-calendar text-purple-400 mr-3"></i>
+                            <span><strong>Año:</strong> 2025</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-handshake text-purple-400 mr-3"></i>
+                            <span><strong>Modalidad:</strong> Articulación SENA con la Educación Media</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soporte y Contacto -->
+    <section class="py-16 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-headset mr-3 text-purple-400"></i>Soporte Técnico
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-purple-400">
+                        <i class="fas fa-question-circle mr-2"></i>Preguntas Frecuentes
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">¿Qué hacer si no puedo iniciar sesión?</h4>
+                            <p class="text-gray-400 text-sm">Verificar correo electrónico y contraseña. Revisar conexión a internet y contactar soporte si persiste el problema.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">¿Cómo restablecer contraseña?</h4>
+                            <p class="text-gray-400 text-sm">Usar la opción "Olvidaste tu contraseña", ingresar correo registrado y seguir instrucciones del email.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">¿Qué hacer si no se guarda información?</h4>
+                            <p class="text-gray-400 text-sm">Verificar campos requeridos, revisar conexión WiFi, refrescar página y reintenter. Si continúa, contactar soporte.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-purple-600 text-white p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-6">
+                        <i class="fas fa-phone mr-2"></i>Información de Contacto
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-envelope text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Correo Electrónico</h4>
+                                <p>kevin.herreravelasco@inemjose.edu.co</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-phone text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Teléfono</h4>
+                                <p>3117738593</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-clock text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Horarios de Atención</h4>
+                                <p>Lunes a Jueves de 8:00 AM a 5:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cronograma -->
+    <section class="py-16 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">
+                <i class="fas fa-calendar-alt mr-3 text-purple-400"></i>Cronograma de Entregas
+            </h2>
+
+            <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden">
+                <div class="grid md:grid-cols-2 gap-0">
+                    <div class="bg-purple-600 text-white p-6">
+                        <h3 class="text-xl font-bold mb-4">
+                            <i class="fas fa-tasks mr-2"></i>Entregas Completadas
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span>Organización del Proyecto</span>
+                                <span class="bg-purple-800 px-2 py-1 rounded text-sm">Mayo 15</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Planteamiento del Problema</span>
+                                <span class="bg-purple-800 px-2 py-1 rounded text-sm">Mayo 30</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Justificación y Objetivos</span>
+                                <span class="bg-purple-800 px-2 py-1 rounded text-sm">Junio 15</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-700 text-white p-6">
+                        <h3 class="text-xl font-bold mb-4">
+                            <i class="fas fa-clock mr-2"></i>Próximas Entregas
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span>Identidad Corporativa</span>
+                                <span class="bg-gray-600 px-2 py-1 rounded text-sm">Julio 30</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Descripción del Producto</span>
+                                <span class="bg-gray-600 px-2 py-1 rounded text-sm">Agosto 15</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Estados Financieros</span>
+                                <span class="bg-gray-600 px-2 py-1 rounded text-sm">Octubre 30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusiones -->
+    <section class="py-16 bg-gradient-to-r from-gray-900 to-purple-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-8">
+                <i class="fas fa-check-circle mr-3"></i>Conclusiones del Proyecto
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div class="bg-gray-800 bg-opacity-50 backdrop-blur-lg p-6 rounded-xl">
+                    <i class="fas fa-rocket text-4xl mb-4 text-purple-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Innovación Tecnológica</h3>
+                    <p class="text-sm opacity-90">
+                        La implementación de TaekwondoData representa un salto tecnológico significativo para el Club de Taekwondo Inemita, modernizando completamente sus procesos administrativos.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 bg-opacity-50 backdrop-blur-lg p-6 rounded-xl">
+                    <i class="fas fa-users text-4xl mb-4 text-purple-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Impacto Social</h3>
+                    <p class="text-sm opacity-90">
+                        Este proyecto beneficia directamente a entrenadores, deportistas y padres de familia, mejorando la experiencia de todos los involucrados en el club.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-800 bg-opacity-50 backdrop-blur-lg p-6 rounded-xl">
+                    <i class="fas fa-graduation-cap text-4xl mb-4 text-purple-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Aprendizaje Técnico</h3>
+                    <p class="text-sm opacity-90">
+                        El desarrollo de esta plataforma nos ha permitido aplicar conocimientos en programación, bases de datos, diseño UI/UX y gestión de proyectos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-gray-800 bg-opacity-50 backdrop-blur-lg rounded-xl p-8 max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold mb-4">Reflexión Final</h3>
+                <p class="text-lg leading-relaxed mb-4">
+                    El proyecto TaekwondoData ha sido una experiencia enriquecedora que nos ha permitido combinar nuestras habilidades técnicas con el impacto social positivo. A través del desarrollo de esta plataforma, hemos logrado crear una solución real para una problemática existente.
+                </p>
+                <p class="text-base opacity-90">
+                    Lo que más nos ha llamado la atención del Técnico en Programación de Software es la capacidad de transformar ideas en soluciones digitales concretas que mejoran la vida de las personas y organizaciones.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-fist-raised text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">TaekwondoData</h3>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Modernizando la gestión del Club de Taekwondo Inemita a través de la tecnología.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Institución Educativa</h4>
+                    <p class="text-gray-400 text-sm mb-2">INEM José Félix de Restrepo</p>
+                    <p class="text-gray-400 text-sm mb-2">Técnico en Programación de Software</p>
+                    <p class="text-gray-400 text-sm">Ficha: 2919638</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contacto</h4>
+                    <p class="text-gray-400 text-sm mb-2">
+                        <i class="fas fa-envelope mr-2"></i>
+                        kevin.herreravelasco@inemjose.edu.co
+                    </p>
+                    <p class="text-gray-400 text-sm mb-2">
+                        <i class="fas fa-phone mr-2"></i>
+                        3117738593
+                    </p>
+                    <p class="text-gray-400 text-sm">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        Poblado, Antioquia
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-500 text-sm">
+                    © 2025 TaekwondoData - Proyecto de Grado - Todos los derechos reservados
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling para la navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
